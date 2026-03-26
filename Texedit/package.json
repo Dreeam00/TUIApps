@@ -1,0 +1,16 @@
+{
+  "name": "texedit",
+  "version": "1.0.0",
+  "description": "めっちゃいいTUIコードエディタ - 簡単・高機能・使いやすい",
+  "main": "index.js",
+  "bin": {
+    "texedit": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "edit": "node index.js"
+  },
+  "keywords": ["tui", "editor", "terminal", "code"],
+  "author": "",
+  "license": "MIT"
+}

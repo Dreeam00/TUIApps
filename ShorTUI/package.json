@@ -1,0 +1,26 @@
+{
+  "name": "shortui",
+  "version": "1.0.0",
+  "description": "TUI Launcher for TUIApps",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "tsx src/index.tsx",
+    "dev": "tsx src/index.tsx"
+  },
+  "keywords": ["tui", "launcher"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "execa": "^9.6.1",
+    "ink": "^6.8.0",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "@types/react": "^19.2.14",
+    "tsx": "^4.19.3",
+    "typescript": "^5.9.3"
+  }
+}
